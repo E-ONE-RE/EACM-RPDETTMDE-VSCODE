@@ -271,6 +271,11 @@
                             <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
                         </Record>
                         <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="{@i18n>label_zimpp}"/>
+                            <PropertyValue Property="Value" Path="Zimpp"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="{@i18n>label_impProvv}"/>
                             <PropertyValue Property="Value" Path="ImpProvv"/>
                             <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
